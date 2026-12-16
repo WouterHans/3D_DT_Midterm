@@ -232,3 +232,8 @@ The user designs the pit on the map (4) and sets working space, slope or sheet p
 4. Tiles are loaded only when the user zooms in, and only the outer faces of the voxels are drawn.
 5. If the clash check is not finished, the UT utilities are only shown on the map for a visual check.
 6. Priority order: wet/dry volumes per soil type first, then the service, then report and export, and the clash check last.
+
+
+
+AI Statement:
+text has been grammarly corrected, and checked on structure and gave feedback
