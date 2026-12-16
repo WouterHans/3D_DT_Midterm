@@ -236,4 +236,4 @@ The user designs the pit on the map (4) and sets working space, slope or sheet p
 
 
 AI Statement:
-text has been grammarly corrected, and checked on structure and gave feedback
+text has been grammarly corrected, and checked on structure and gave feedback. Visualastion of the datastructure has been done trough AI.
